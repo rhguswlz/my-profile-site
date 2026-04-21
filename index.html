@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>고도리(DORI) - 코어뱅킹개발자</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.1);
+        }
+
+        .button-hover {
+            transition: all 0.3s ease;
+        }
+
+        .button-hover:hover {
+            transform: scale(1.05);
+        }
+
+        .scroll-arrow {
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(10px);
+            }
+        }
+
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            object-fit: contain;
+            mix-blend-mode: screen;
+            filter: contrast(1.1) brightness(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-b from-blue-50 to-white text-gray-800">
+    <!-- Hero 섹션 -->
+    <section class="min-h-screen flex items-center justify-center px-4 py-20">
+        <div class="text-center fade-in visible">
+            <!-- 프로필 이미지 -->
+            <div class="mb-8 flex justify-center">
+                <img src="piplup.png"
+                     alt="Piplup - 팽도리"
+                     class="profile-image">
+            </div>
+
+            <!-- 이름 -->
+            <h1 class="text-5xl md:text-6xl font-bold mb-4 gradient-text">
+                고도리(DORI)
+            </h1>
+
+            <!-- 직책 -->
+            <p class="text-2xl md:text-3xl text-blue-600 font-semibold mb-6">
+                코어뱅킹개발자
+            </p>
+
+            <!-- 소개 -->
+            <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-12 leading-relaxed">
+                안녕하세요! 은행에서 수신코어개발자로 일하고 있는 고도리입니다.<br>
+                클로드랑 친해지고 있는 중이에요. 🚀
+            </p>
+
+            <!-- 스크롤 버튼 -->
+            <div class="flex justify-center">
+                <a href="#projects" class="scroll-arrow text-blue-600 text-4xl hover:text-blue-800 transition">
+                    ↓
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects 섹션 -->
+    <section id="projects" class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-4 gradient-text">
+                Projects & Portfolio
+            </h2>
+            <p class="text-center text-gray-600 text-lg mb-16">
+                진행 중인 프로젝트와 포트폴리오
+            </p>
+
+            <!-- 프로젝트 카드 그리드 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 프로젝트 1 -->
+                <div class="fade-in card-hover bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-100 rounded-lg mb-4 flex items-center justify-center">
+                        <span class="text-2xl">🏦</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                        수신 코어 시스템
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        은행 수신 업무 처리를 위한 핵심 시스템 개발 및 유지보수
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">
+                            Java
+                        </span>
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">
+                            Spring Boot
+                        </span>
+                        <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">
+                            Oracle
+                        </span>
+                    </div>
+                    <a href="#" class="inline-block text-blue-600 font-semibold hover:text-blue-800 transition">
+                        자세히 보기 →
+                    </a>
+                </div>
+
+                <!-- 프로젝트 2 -->
+                <div class="fade-in card-hover bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                    <div class="w-12 h-12 bg-green-100 rounded-lg mb-4 flex items-center justify-center">
+                        <span class="text-2xl">⚙️</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                        배치 자동화
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        일일 데이터 처리 및 정산 배치 시스템 최적화
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium">
+                            Python
+                        </span>
+                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium">
+                            Shell Script
+                        </span>
+                        <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium">
+                            Airflow
+                        </span>
+                    </div>
+                    <a href="#" class="inline-block text-green-600 font-semibold hover:text-green-800 transition">
+                        자세히 보기 →
+                    </a>
+                </div>
+
+                <!-- 프로젝트 3 -->
+                <div class="fade-in card-hover bg-white rounded-2xl p-8 shadow-lg border border-gray-100">
+                    <div class="w-12 h-12 bg-purple-100 rounded-lg mb-4 flex items-center justify-center">
+                        <span class="text-2xl">📊</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">
+                        모니터링 대시보드
+                    </h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        실시간 시스템 모니터링 및 분석 대시보드 개발
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium">
+                            React
+                        </span>
+                        <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium">
+                            Node.js
+                        </span>
+                        <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium">
+                            GraphQL
+                        </span>
+                    </div>
+                    <a href="#" class="inline-block text-purple-600 font-semibold hover:text-purple-800 transition">
+                        자세히 보기 →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact 섹션 -->
+    <section id="contact" class="py-20 px-4 bg-gradient-to-r from-blue-600 to-blue-800">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">
+                함께 일해봅시다
+            </h2>
+            <p class="text-blue-100 text-lg mb-12">
+                프로젝트, 협업, 또는 궁금한 점이 있으신가요?<br>
+                아래 채널을 통해 연락주세요!
+            </p>
+
+            <!-- 연락처 버튼 -->
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <!-- 이메일 버튼 -->
+                <a href="mailto:your-email@example.com"
+                   class="button-hover bg-white text-blue-600 font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition inline-flex items-center justify-center gap-3">
+                    <span class="text-2xl">📧</span>
+                    <span>이메일 보내기</span>
+                </a>
+
+                <!-- GitHub 버튼 -->
+                <a href="https://github.com"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="button-hover bg-gray-900 text-white font-bold py-4 px-8 rounded-xl shadow-lg hover:shadow-xl transition inline-flex items-center justify-center gap-3">
+                    <span class="text-2xl">🐙</span>
+                    <span>GitHub 방문</span>
+                </a>
+            </div>
+
+            <!-- 추가 소셜 링크 -->
+            <div class="mt-12 flex justify-center gap-6">
+                <a href="#" class="text-white hover:text-blue-200 transition text-sm">
+                    LinkedIn
+                </a>
+                <span class="text-blue-300">•</span>
+                <a href="#" class="text-white hover:text-blue-200 transition text-sm">
+                    Blog
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 text-center py-8 px-4">
+        <p class="mb-2">© 2024 고도리(DORI). All rights reserved.</p>
+        <p class="text-sm text-gray-500">코어뱅킹개발자 | 클로드 애호가 🤖</p>
+    </footer>
+
+    <!-- Scroll Animation Script -->
+    <script>
+        // IntersectionObserver를 사용한 페이드인 애니메이션
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // 모든 fade-in 요소 감시
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // 부드러운 스크롤 클릭 핸들러
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
